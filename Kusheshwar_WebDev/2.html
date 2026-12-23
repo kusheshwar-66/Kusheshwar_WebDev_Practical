@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+    <hr>
+
+    <form>
+
+        <h2>Personal Details</h2>
+
+        <label>Full Name:</label>
+        <input type="text" name="name"
+               value="Kusheshwar Tiwari" required>
+        <br><br>
+
+        <label>Email Address:</label>
+        <input type="email" name="email"
+               value="kusheshwar.tiwari@rungta.org" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+               value="6200992243" maxlength="10" required>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob"
+               value="2006-04-19" required>
+        <br><br>
+
+        <h2>Gender</h2>
+
+        <input type="radio" name="gender"
+               value="Male" checked>
+        <label>Male</label>
+
+        <input type="radio" name="gender"
+               value="Female">
+        <label>Female</label>
+
+        <input type="radio" name="gender"
+               value="Other">
+        <label>Other</label>
+
+        <br><br>
+
+        <h2>Course Selection</h2>
+
+        <label>Select Course:</label>
+
+        <select name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="B.Tech CSE">B.Tech CSE</option>
+            <option value="B.Tech AI & ML" selected>
+                B.Tech CSE (AI & ML)
+            </option>
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="BBA">BBA</option>
+            <option value="MBA">MBA</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+    <hr>
+
+    <h2>Registered Students</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Student Name</th>
+            <th>Roll Number</th>
+            <th>Course</th>
+        </tr>
+
+        <tr>
+            <td>Rahul Sharma</td>
+            <td>101</td>
+            <td>B.Tech CSE</td>
+        </tr>
+
+        <tr>
+            <td>Amit Verma</td>
+            <td>102</td>
+            <td>B.Tech AI & ML</td>
+        </tr>
+
+        <tr>
+            <td>Priya Singh</td>
+            <td>103</td>
+            <td>BCA</td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <hr>
+
+    <h3>Thank You for Registering!</h3>
+
+    <p>© 2026 Student Registration Portal</p>
+
+</body>
+</html>
